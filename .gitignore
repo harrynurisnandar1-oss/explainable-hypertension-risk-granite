@@ -1,0 +1,69 @@
+# ── Secrets (never commit API tokens) ───────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# ── Virtual environments ────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ── Jupyter ─────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+
+# ── Testing / linting / type checking ───────────────────────
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# ── Generated results (keep the folder, not the files) ──────
+results/*
+!results/.gitkeep
+
+# ── Logs & temporary files ──────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# ── Office lock files (created while the .pptx is open) ─────
+~$*
+
+# ── IDE / editors ───────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+.claude/settings.local.json
+
+# ── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
